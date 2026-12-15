@@ -2,11 +2,11 @@ Changelog
 =========
 
 
-0.4.1 (unreleased)
+0.5.0 (2026-12-15)
 ------------------
 
-- Nothing changed yet.
-
+- Upgraded to plone 6.0.17
+  [sgeulette]
 
 0.4.0 (2026-11-11)
 ------------------
